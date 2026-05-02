@@ -1,2 +1,3 @@
-# api/index.py
 from main import app
+
+handler = app
